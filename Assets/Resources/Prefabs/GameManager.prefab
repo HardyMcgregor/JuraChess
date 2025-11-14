@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8265119818047982184
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2821193967185466357}
+  - component: {fileID: 3321439544062597579}
+  - component: {fileID: 9090570668090345711}
+  m_Layer: 5
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2821193967185466357
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8265119818047982184}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &3321439544062597579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8265119818047982184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db331135a25b3e447bcd555b4abbd66e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  highlightPrefab: {fileID: 6425263143927600329, guid: 8d227eefe11ca374b867e60541c26e4e, type: 3}
+  promotionUI: {fileID: 0}
+  whiteQueenPrefab: {fileID: 4410007921268233068, guid: 871c64531b1b4174e8f3ac702ec5edb9, type: 3}
+  whiteRookPrefab: {fileID: 1781205067640527668, guid: 0c9a22149dbba8a49bc669f77f30d1da, type: 3}
+  whiteBishopPrefab: {fileID: 5151564733716325827, guid: a0f96485ba2f18b49a8cbf29fb95e5aa, type: 3}
+  whiteKnightPrefab: {fileID: 752769120315618757, guid: 6f899890c234f174089657f28e6cf73d, type: 3}
+  blackQueenPrefab: {fileID: 2495049217003747818, guid: c71359e99edb577409c12f3ff71c58d4, type: 3}
+  blackRookPrefab: {fileID: 4328502165617655901, guid: 75876bfaec5451140bc28d1a6c0bf2bf, type: 3}
+  blackBishopPrefab: {fileID: 7263829839034647335, guid: fc88cacddb9f8e847bd074bb2408983d, type: 3}
+  blackKnightPrefab: {fileID: 1404629572429010642, guid: 7c27a33ce2332b24d8cb4e021b1188ed, type: 3}
+  gameOverPanel: {fileID: 0}
+  gameOverTitle: {fileID: 0}
+  gameOverMessage: {fileID: 0}
+  restartButton: {fileID: 0}
+  quitButton: {fileID: 0}
+  chessAI: {fileID: 9090570668090345711}
+  currentGameState: 0
+--- !u!114 &9090570668090345711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8265119818047982184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06e5e51e57ebeff40a96cf4d3ce78921, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
